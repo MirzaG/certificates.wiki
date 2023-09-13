@@ -1,2 +1,2 @@
 Contact me at:
-Email: mirzausman501@gmail.com
+mirzausman501@gmail.com
